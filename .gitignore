@@ -1,1 +1,58 @@
-node_modules
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/               # If using `next export`
+
+# Production build
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.log
+
+*.gz
+
+
+# Environment variables
+.env
+.env.*.local
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Testing
+coverage/
+.jest/
+
+# Optional: TypeScript
+*.tsbuildinfo
+
+# Optional: Ignore local debug configs
+*.local
+
+# Optional: Ignore vercel config overrides
+.vercel/
+
+# Optional: Next.js cache for turbo tasks
+.next/cache/
+
+# Optional: Ignore ESLint cache
+.eslintcache
+
+# Optional: Ignore Prettier config cache
+.prettier-cache/
