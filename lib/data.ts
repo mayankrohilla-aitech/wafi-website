@@ -1,0 +1,286 @@
+export const services = [
+  {
+    id: "express-wash",
+    title: "Express Car Wash",
+    description: "Quick and efficient exterior wash with premium products and techniques.",
+    price: "AED 45",
+    image: "/placeholder.svg?height=250&width=400",
+    detailedDescription:
+      "Our Express Car Wash service provides a thorough exterior cleaning using premium soap, microfiber cloths, and professional techniques. Perfect for maintaining your vehicle's appearance between detailed services.",
+    process: [
+      "Pre-rinse to remove loose dirt and debris",
+      "Apply premium car shampoo with foam cannon",
+      "Hand wash with microfiber mitt using two-bucket method",
+      "Clean wheels and tires with specialized products",
+      "Final rinse and spot-free drying",
+      "Quick interior vacuum and wipe-down",
+    ],
+    duration: "15-20 minutes",
+    category: "wash",
+  },
+  {
+    id: "interior-detailing",
+    title: "Interior Detailing",
+    description: "Complete interior cleaning including seats, dashboard, and carpet care.",
+    price: "AED 120",
+    image: "/placeholder.svg?height=250&width=400",
+    detailedDescription:
+      "Comprehensive interior detailing service that restores your vehicle's cabin to like-new condition. We clean, condition, and protect all interior surfaces.",
+    process: [
+      "Remove all personal items and floor mats",
+      "Vacuum seats, carpets, and crevices thoroughly",
+      "Clean and condition leather or fabric seats",
+      "Detail dashboard, console, and door panels",
+      "Clean windows and mirrors inside",
+      "Apply protective treatments to surfaces",
+    ],
+    duration: "45-60 minutes",
+    category: "detailing",
+  },
+  {
+    id: "wax-polish",
+    title: "Premium Wax & Polish",
+    description: "Professional waxing and polishing for lasting shine and protection.",
+    price: "AED 180",
+    image: "/placeholder.svg?height=250&width=400",
+    detailedDescription:
+      "Our premium wax and polish service enhances your vehicle's paint with deep cleaning, polishing, and protective wax application for long-lasting shine and protection.",
+    process: [
+      "Thorough wash and dry preparation",
+      "Clay bar treatment to remove contaminants",
+      "Machine polish to remove minor scratches",
+      "Apply premium carnauba wax by hand",
+      "Buff to high-gloss finish",
+      "Dress tires and trim for complete look",
+    ],
+    duration: "90-120 minutes",
+    category: "protection",
+  },
+  {
+    id: "ceramic-coating",
+    title: "Ceramic Coating",
+    description: "Advanced ceramic coating for ultimate paint protection and durability.",
+    price: "AED 350",
+    image: "/placeholder.svg?height=250&width=400",
+    detailedDescription:
+      "Professional ceramic coating application provides the ultimate protection for your vehicle's paint. This advanced treatment creates a permanent bond with the paint surface.",
+    process: [
+      "Complete paint decontamination and correction",
+      "Surface preparation with isopropyl alcohol",
+      "Apply ceramic coating in controlled environment",
+      "Allow proper curing time between coats",
+      "Final inspection and quality check",
+      "Provide maintenance instructions",
+    ],
+    duration: "4-6 hours",
+    category: "protection",
+  },
+  {
+    id: "full-detailing",
+    title: "Full Detailing Package",
+    description: "Complete interior and exterior detailing for the ultimate car care experience.",
+    price: "AED 280",
+    image: "/placeholder.svg?height=250&width=400",
+    detailedDescription:
+      "Our most comprehensive service combining interior detailing, exterior wash, wax, and protection treatments for the complete car care experience.",
+    process: [
+      "Complete exterior wash and decontamination",
+      "Full interior cleaning and conditioning",
+      "Paint correction and polishing",
+      "Premium wax application",
+      "Tire and trim dressing",
+      "Final quality inspection",
+    ],
+    duration: "3-4 hours",
+    category: "premium",
+  },
+  {
+    id: "engine-cleaning",
+    title: "Engine Bay Cleaning",
+    description: "Professional engine bay cleaning and detailing service.",
+    price: "AED 85",
+    image: "/placeholder.svg?height=250&width=400",
+    detailedDescription:
+      "Safe and effective engine bay cleaning that removes grease, dirt, and grime while protecting sensitive components.",
+    process: [
+      "Cover sensitive electrical components",
+      "Apply degreasing agents to engine surfaces",
+      "Gentle pressure washing with appropriate settings",
+      "Detail individual components by hand",
+      "Apply protective dressing to plastics and rubber",
+      "Final inspection and component check",
+    ],
+    duration: "30-45 minutes",
+    category: "specialty",
+  },
+  {
+    id: "paint-protection",
+    title: "Paint Protection Film",
+    description: "Invisible protective film that shields your car's paint from damage.",
+    price: "AED 450",
+    image: "/placeholder.svg?height=250&width=400",
+    detailedDescription:
+      "Our Paint Protection Film (PPF) service provides invisible protection for your vehicle's paint, preventing chips, scratches, and environmental damage.",
+    process: [
+      "Thorough paint surface preparation and cleaning",
+      "Precise measurement and cutting of protection film",
+      "Professional application with heat activation",
+      "Edge sealing and quality inspection",
+      "Final buffing and finishing touches",
+      "Care instructions and warranty information",
+    ],
+    duration: "6-8 hours",
+    category: "protection",
+  },
+  {
+    id: "headlight-restoration",
+    title: "Headlight Restoration",
+    description: "Restore cloudy, yellowed headlights to crystal clear condition.",
+    price: "AED 95",
+    image: "/placeholder.svg?height=250&width=400",
+    detailedDescription:
+      "Professional headlight restoration service that removes oxidation, yellowing, and cloudiness to restore optimal visibility and appearance.",
+    process: [
+      "Assessment of headlight condition and damage",
+      "Masking and protection of surrounding areas",
+      "Progressive sanding with multiple grits",
+      "Polishing compound application",
+      "UV protective coating application",
+      "Final inspection and quality check",
+    ],
+    duration: "45-60 minutes",
+    category: "restoration",
+  },
+]
+
+export const testimonials = [
+  {
+    name: "Ahmed Al-Rashid",
+    rating: 5,
+    review:
+      "Exceptional service! My Mercedes looks brand new after their premium detailing. The attention to every detail is remarkable. Worth every dirham!",
+    image: "/placeholder.svg?height=60&width=60",
+    service: "Premium Detailing",
+    date: "2 weeks ago",
+  },
+  {
+    name: "Sarah Johnson",
+    rating: 5,
+    review:
+      "Best car wash in the area! Been coming here with my BMW for 2 years. Consistently excellent results every time. The team is professional and friendly.",
+    image: "/placeholder.svg?height=60&width=60",
+    service: "Express Car Wash",
+    date: "1 month ago",
+  },
+  {
+    name: "Mohammed Khalil",
+    rating: 5,
+    review:
+      "Professional team and premium products. My Audi has never looked better. Highly recommend their ceramic coating service! Long-lasting protection.",
+    image: "/placeholder.svg?height=60&width=60",
+    service: "Ceramic Coating",
+    date: "3 weeks ago",
+  },
+  {
+    name: "Lisa Chen",
+    rating: 5,
+    review:
+      "Amazing interior detailing service! They transformed my car's interior completely. Very thorough work and reasonable pricing. Will definitely return.",
+    image: "/placeholder.svg?height=60&width=60",
+    service: "Interior Detailing",
+    date: "1 week ago",
+  },
+  {
+    name: "Omar Hassan",
+    rating: 5,
+    review:
+      "Fast and efficient service without compromising quality. The express wash is perfect for my busy schedule. Great value for money!",
+    image: "/placeholder.svg?height=60&width=60",
+    service: "Express Car Wash",
+    date: "4 days ago",
+  },
+  {
+    name: "Jennifer Martinez",
+    rating: 5,
+    review:
+      "The full detailing package exceeded my expectations. My car looks showroom ready! Professional staff and excellent customer service throughout.",
+    image: "/placeholder.svg?height=60&width=60",
+    service: "Full Detailing Package",
+    date: "2 weeks ago",
+  },
+]
+
+export const galleryImages = [
+  {
+    id: 1,
+    src: "/placeholder.svg?height=400&width=600",
+    category: "cars",
+    title: "Luxury Car Exterior Transformation",
+  },
+  {
+    id: 2,
+    src: "/placeholder.svg?height=400&width=600",
+    category: "shop",
+    title: "Professional Car Wash Facility",
+  },
+  {
+    id: 3,
+    src: "/placeholder.svg?height=400&width=600",
+    category: "cars",
+    title: "Ceramic Coating Application",
+  },
+  {
+    id: 4,
+    src: "/placeholder.svg?height=400&width=600",
+    category: "warehouse",
+    title: "Professional Equipment Storage",
+  },
+  {
+    id: 5,
+    src: "/placeholder.svg?height=400&width=600",
+    category: "cars",
+    title: "BMW Interior Detailing",
+  },
+  {
+    id: 6,
+    src: "/placeholder.svg?height=400&width=600",
+    category: "shop",
+    title: "Expert Team at Work",
+  },
+  {
+    id: 7,
+    src: "/placeholder.svg?height=400&width=600",
+    category: "cars",
+    title: "Mercedes Premium Wax & Polish",
+  },
+  {
+    id: 8,
+    src: "/placeholder.svg?height=400&width=600",
+    category: "warehouse",
+    title: "Premium Car Care Products",
+  },
+  {
+    id: 9,
+    src: "/placeholder.svg?height=400&width=600",
+    category: "cars",
+    title: "Audi Engine Bay Detailing",
+  },
+  {
+    id: 10,
+    src: "/placeholder.svg?height=400&width=600",
+    category: "shop",
+    title: "Modern Wash Bay Facility",
+  },
+  {
+    id: 11,
+    src: "/placeholder.svg?height=400&width=600",
+    category: "warehouse",
+    title: "Professional Detailing Tools",
+  },
+  {
+    id: 12,
+    src: "/placeholder.svg?height=400&width=600",
+    category: "cars",
+    title: "Luxury SUV Complete Transformation",
+  },
+]
