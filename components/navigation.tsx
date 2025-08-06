@@ -1,13 +1,14 @@
-"use client"
+"use client";
 
-import { useState } from "react"
-import { Button } from "@/components/ui/button"
-import { ChevronDown, Menu, X } from 'lucide-react'
-import Link from "next/link"
-import { services } from "@/lib/data"
+import { useState } from "react";
+import { Button } from "@/components/ui/button";
+import { ChevronDown, Menu, X } from "lucide-react";
+import Link from "next/link";
+import { services } from "@/lib/data";
+import Image from "next/image";
 
 export function Navigation() {
-  const [isMenuOpen, setIsMenuOpen] = useState(false)
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
     <nav className="bg-white shadow-sm border-b sticky top-0 z-50">
@@ -15,7 +16,13 @@ export function Navigation() {
         <div className="flex justify-between items-center h-16">
           <div className="flex items-center">
             <Link href="/" className="text-2xl font-bold text-[#0070EF]">
-              WAFI PLUS CAR CARE
+              <Image
+                src="/logo.png"
+                alt="Wafi Plus Car Care Logo"
+                width={200}
+                height={80}
+                className="h-14 w-auto"
+              />
             </Link>
           </div>
 
@@ -63,14 +70,23 @@ export function Navigation() {
 
           <div className="hidden md:block">
             <Link href="/contact">
-              <Button className="bg-[#FBC239] hover:bg-[#FBC239]/90 text-black font-semibold">Get Appointment</Button>
+              <Button className="bg-[#FBC239] hover:bg-[#FBC239]/90 text-black font-semibold">
+                Get Appointment
+              </Button>
             </Link>
           </div>
 
           {/* Mobile menu button */}
           <div className="md:hidden">
-            <button onClick={() => setIsMenuOpen(!isMenuOpen)} className="text-gray-700 hover:text-[#0070EF] p-2">
-              {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+            <button
+              onClick={() => setIsMenuOpen(!isMenuOpen)}
+              className="text-gray-700 hover:text-[#0070EF] p-2"
+            >
+              {isMenuOpen ? (
+                <X className="h-6 w-6" />
+              ) : (
+                <Menu className="h-6 w-6" />
+              )}
             </button>
           </div>
         </div>
@@ -80,7 +96,10 @@ export function Navigation() {
       {isMenuOpen && (
         <div className="md:hidden bg-white border-t">
           <div className="px-2 pt-2 pb-3 space-y-1">
-            <Link href="/about" className="block px-3 py-2 text-gray-700 hover:text-[#0070EF]">
+            <Link
+              href="/about"
+              className="block px-3 py-2 text-gray-700 hover:text-[#0070EF]"
+            >
               About
             </Link>
             <div className="px-3 py-2">
@@ -97,10 +116,16 @@ export function Navigation() {
                 ))}
               </div>
             </div>
-            <Link href="/gallery" className="block px-3 py-2 text-gray-700 hover:text-[#0070EF]">
+            <Link
+              href="/gallery"
+              className="block px-3 py-2 text-gray-700 hover:text-[#0070EF]"
+            >
               Gallery
             </Link>
-            <Link href="/contact" className="block px-3 py-2 text-gray-700 hover:text-[#0070EF]">
+            <Link
+              href="/contact"
+              className="block px-3 py-2 text-gray-700 hover:text-[#0070EF]"
+            >
               Contact
             </Link>
             <div className="px-3 py-2">
@@ -114,5 +139,5 @@ export function Navigation() {
         </div>
       )}
     </nav>
-  )
+  );
 }

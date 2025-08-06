@@ -1,15 +1,18 @@
-"use client"
+"use client";
 
-import { MessageCircle } from 'lucide-react'
-import { Button } from "@/components/ui/button"
+import { MessageCircle } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 export function WhatsAppButton() {
   const handleWhatsAppClick = () => {
-    const phoneNumber = "971501234567" // Replace with actual WhatsApp number
-    const message = "Hello! I'm interested in your car care services. Can you help me?"
-    const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`
-    window.open(whatsappUrl, "_blank")
-  }
+    const phoneNumber = "+971586642871"; // Replace with actual WhatsApp number
+    const message =
+      "Hello! I'm interested in your car care services. Can you help me?";
+    const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(
+      message
+    )}`;
+    window.open(whatsappUrl, "_blank");
+  };
 
   return (
     <Button
@@ -19,5 +22,5 @@ export function WhatsAppButton() {
     >
       <MessageCircle className="h-6 w-6" />
     </Button>
-  )
+  );
 }

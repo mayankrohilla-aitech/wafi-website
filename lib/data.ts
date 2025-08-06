@@ -1,157 +1,172 @@
 export const services = [
   {
-    id: "express-wash",
-    title: "Express Car Wash",
-    description: "Quick and efficient exterior wash with premium products and techniques.",
-    price: "AED 45",
+    id: "body-wash",
+    title: "Body Washing",
+    description:
+      "Quick and efficient exterior wash to maintain vehicle cleanliness.",
+    price: {
+      sedan: "AED 20",
+      suv: "AED 25",
+    },
     image: "/placeholder.svg?height=250&width=400",
     detailedDescription:
-      "Our Express Car Wash service provides a thorough exterior cleaning using premium soap, microfiber cloths, and professional techniques. Perfect for maintaining your vehicle's appearance between detailed services.",
+      "A fast yet thorough exterior cleaning service using premium shampoos and safe washing techniques, ideal for regular vehicle upkeep.",
     process: [
-      "Pre-rinse to remove loose dirt and debris",
-      "Apply premium car shampoo with foam cannon",
-      "Hand wash with microfiber mitt using two-bucket method",
-      "Clean wheels and tires with specialized products",
-      "Final rinse and spot-free drying",
-      "Quick interior vacuum and wipe-down",
+      "Pre-rinse to remove dust and dirt",
+      "Foam application using high-pressure cannon",
+      "Hand wash with microfiber mitts",
+      "Wheel and tire cleaning",
+      "Final rinse and towel drying",
     ],
     duration: "15-20 minutes",
     category: "wash",
   },
   {
-    id: "interior-detailing",
-    title: "Interior Detailing",
-    description: "Complete interior cleaning including seats, dashboard, and carpet care.",
-    price: "AED 120",
+    id: "steam-wash",
+    title: "Steam Washing",
+    description:
+      "High-temperature steam cleaning for deep exterior and underbody hygiene.",
+    price: {
+      sedan: "AED 40",
+      suv: "AED 50",
+    },
     image: "/placeholder.svg?height=250&width=400",
     detailedDescription:
-      "Comprehensive interior detailing service that restores your vehicle's cabin to like-new condition. We clean, condition, and protect all interior surfaces.",
+      "Steam wash removes stubborn dirt, grime, and bacteria without damaging paint, ideal for eco-conscious deep cleaning.",
     process: [
-      "Remove all personal items and floor mats",
-      "Vacuum seats, carpets, and crevices thoroughly",
-      "Clean and condition leather or fabric seats",
-      "Detail dashboard, console, and door panels",
-      "Clean windows and mirrors inside",
-      "Apply protective treatments to surfaces",
+      "Pre-rinse",
+      "Steam cleaning of body panels and underbody",
+      "High-pressure rinse",
+      "Wipe down with microfiber cloth",
     ],
-    duration: "45-60 minutes",
+    duration: "30-40 minutes",
+    category: "wash",
+  },
+  {
+    id: "full-wash",
+    title: "Full Washing",
+    description:
+      "Complete interior and exterior wash for overall vehicle cleanliness.",
+    price: {
+      sedan: "AED 35",
+      suv: "AED 45",
+    },
+    image: "/placeholder.svg?height=250&width=400",
+    detailedDescription:
+      "Comprehensive service covering both inside and outside of your car, ensuring a fresh and clean vehicle experience.",
+    process: [
+      "Exterior pre-rinse and foam wash",
+      "Hand wash and drying",
+      "Interior vacuuming and dusting",
+      "Glass cleaning and wipe down",
+    ],
+    duration: "30-45 minutes",
+    category: "wash",
+  },
+  {
+    id: "body-polish",
+    title: "Body Polishing / Exterior Detailing",
+    description: "Restores paint gloss and removes minor imperfections.",
+    price: {
+      sedan: "AED 300",
+      suv: "AED 350",
+    },
+    image: "/placeholder.svg?height=250&width=400",
+    detailedDescription:
+      "Removes swirl marks, light scratches, and oxidation through professional polishing techniques, restoring paint clarity and depth.",
+    process: [
+      "Paint surface inspection",
+      "Clay bar treatment",
+      "Machine polishing with compounds",
+      "Buffing and surface sealing",
+    ],
+    duration: "2-3 hours",
     category: "detailing",
   },
   {
-    id: "wax-polish",
-    title: "Premium Wax & Polish",
-    description: "Professional waxing and polishing for lasting shine and protection.",
-    price: "AED 180",
+    id: "interior-detail",
+    title: "Interior Cleaning / Interior Detailing",
+    description: "Deep cleaning of seats, carpets, dashboard, and more.",
+    price: {
+      sedan: "AED 300",
+      suv: "AED 350",
+    },
     image: "/placeholder.svg?height=250&width=400",
     detailedDescription:
-      "Our premium wax and polish service enhances your vehicle's paint with deep cleaning, polishing, and protective wax application for long-lasting shine and protection.",
+      "Thorough interior detailing to remove stains, odors, and dust from all surfaces, providing a refreshed cabin environment.",
     process: [
-      "Thorough wash and dry preparation",
-      "Clay bar treatment to remove contaminants",
-      "Machine polish to remove minor scratches",
-      "Apply premium carnauba wax by hand",
-      "Buff to high-gloss finish",
-      "Dress tires and trim for complete look",
+      "Vacuuming seats, floors, and trunk",
+      "Steam cleaning carpets and upholstery",
+      "Dashboard and console detailing",
+      "Leather treatment or fabric protection",
     ],
-    duration: "90-120 minutes",
-    category: "protection",
+    duration: "2-3 hours",
+    category: "detailing",
+  },
+  {
+    id: "car-painting",
+    title: "Car Painting",
+    description:
+      "High-quality paint services for full-body repaint or touch-up.",
+    price: {
+      sedan: "AED 300",
+      suv: "AED 350",
+    },
+    image: "/placeholder.svg?height=250&width=400",
+    detailedDescription:
+      "Professional-grade paint application for damage repair or complete vehicle refresh. Color matching and finish guaranteed.",
+    process: [
+      "Surface preparation and sanding",
+      "Priming and masking",
+      "Spray painting",
+      "Clear coat application and drying",
+      "Polishing and finishing",
+    ],
+    duration: "1-2 days",
+    category: "paint",
   },
   {
     id: "ceramic-coating",
     title: "Ceramic Coating",
-    description: "Advanced ceramic coating for ultimate paint protection and durability.",
-    price: "AED 350",
+    description: "Advanced protection with long-lasting ceramic finish.",
+    price: {
+      sedan: "AED 800",
+      suv: "AED 900",
+    },
     image: "/placeholder.svg?height=250&width=400",
     detailedDescription:
-      "Professional ceramic coating application provides the ultimate protection for your vehicle's paint. This advanced treatment creates a permanent bond with the paint surface.",
+      "Durable ceramic coating that bonds with paint to offer hydrophobic and scratch-resistant properties for years.",
     process: [
-      "Complete paint decontamination and correction",
-      "Surface preparation with isopropyl alcohol",
-      "Apply ceramic coating in controlled environment",
-      "Allow proper curing time between coats",
-      "Final inspection and quality check",
-      "Provide maintenance instructions",
+      "Surface prep and decontamination",
+      "Paint correction if needed",
+      "Ceramic application in layers",
+      "Curing and inspection",
     ],
-    duration: "4-6 hours",
+    duration: "8-12 hours",
     category: "protection",
   },
   {
-    id: "full-detailing",
-    title: "Full Detailing Package",
-    description: "Complete interior and exterior detailing for the ultimate car care experience.",
-    price: "AED 280",
+    id: "ppf",
+    title: "Paint Protection Film (PPF)",
+    description:
+      "Invisible film layer to protect your car from scratches and chips.",
+    price: {
+      sedan: "AED 5500",
+      suv: "AED 6500",
+    },
     image: "/placeholder.svg?height=250&width=400",
     detailedDescription:
-      "Our most comprehensive service combining interior detailing, exterior wash, wax, and protection treatments for the complete car care experience.",
+      "High-quality, self-healing PPF provides superior protection against stone chips, scratches, and UV damage.",
     process: [
-      "Complete exterior wash and decontamination",
-      "Full interior cleaning and conditioning",
-      "Paint correction and polishing",
-      "Premium wax application",
-      "Tire and trim dressing",
-      "Final quality inspection",
+      "Wash and paint surface prep",
+      "Panel-by-panel film application",
+      "Bubble removal and alignment",
+      "Curing and final inspection",
     ],
-    duration: "3-4 hours",
-    category: "premium",
-  },
-  {
-    id: "engine-cleaning",
-    title: "Engine Bay Cleaning",
-    description: "Professional engine bay cleaning and detailing service.",
-    price: "AED 85",
-    image: "/placeholder.svg?height=250&width=400",
-    detailedDescription:
-      "Safe and effective engine bay cleaning that removes grease, dirt, and grime while protecting sensitive components.",
-    process: [
-      "Cover sensitive electrical components",
-      "Apply degreasing agents to engine surfaces",
-      "Gentle pressure washing with appropriate settings",
-      "Detail individual components by hand",
-      "Apply protective dressing to plastics and rubber",
-      "Final inspection and component check",
-    ],
-    duration: "30-45 minutes",
-    category: "specialty",
-  },
-  {
-    id: "paint-protection",
-    title: "Paint Protection Film",
-    description: "Invisible protective film that shields your car's paint from damage.",
-    price: "AED 450",
-    image: "/placeholder.svg?height=250&width=400",
-    detailedDescription:
-      "Our Paint Protection Film (PPF) service provides invisible protection for your vehicle's paint, preventing chips, scratches, and environmental damage.",
-    process: [
-      "Thorough paint surface preparation and cleaning",
-      "Precise measurement and cutting of protection film",
-      "Professional application with heat activation",
-      "Edge sealing and quality inspection",
-      "Final buffing and finishing touches",
-      "Care instructions and warranty information",
-    ],
-    duration: "6-8 hours",
+    duration: "2-3 days",
     category: "protection",
   },
-  {
-    id: "headlight-restoration",
-    title: "Headlight Restoration",
-    description: "Restore cloudy, yellowed headlights to crystal clear condition.",
-    price: "AED 95",
-    image: "/placeholder.svg?height=250&width=400",
-    detailedDescription:
-      "Professional headlight restoration service that removes oxidation, yellowing, and cloudiness to restore optimal visibility and appearance.",
-    process: [
-      "Assessment of headlight condition and damage",
-      "Masking and protection of surrounding areas",
-      "Progressive sanding with multiple grits",
-      "Polishing compound application",
-      "UV protective coating application",
-      "Final inspection and quality check",
-    ],
-    duration: "45-60 minutes",
-    category: "restoration",
-  },
-]
+];
 
 export const testimonials = [
   {
@@ -208,7 +223,7 @@ export const testimonials = [
     service: "Full Detailing Package",
     date: "2 weeks ago",
   },
-]
+];
 
 export const galleryImages = [
   {
@@ -283,4 +298,4 @@ export const galleryImages = [
     category: "cars",
     title: "Luxury SUV Complete Transformation",
   },
-]
+];
